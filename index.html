@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Salesforce Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      background-color: #ffffff;
+    }
+
+    /* צד שמאל – אזור ההתחברות של Salesforce */
+    .login-section {
+      width: 40%;
+      min-width: 360px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* זה המקום שבו Salesforce "מזריק" את טופס ההתחברות */
+    #sfdc_login_container {
+      width: 320px;
+    }
+
+    /* צד ימין – תמונת רקע */
+    .image-section {
+      width: 60%;
+      background-image: url(https://orgfarm-b76a180086-dev-ed.develop.my.salesforce.com/sfc/p/gL000008brgf/a/gL0000003ySf/vOkWpKNU4XN3KJam57p.4Esh5Vwf46A1ZpBRvn5LGUw);
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* רספונסיביות */
+    @media (max-width: 900px) {
+      .image-section {
+        display: none;
+      }
+
+      .login-section {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- צד שמאל -->
+  <div class="login-section">
+    <!-- Salesforce משתמש ב־DIV הזה -->
+    <div id="sfdc_login_container">
+      <!-- Salesforce יטען כאן את טופס ההתחברות -->
+    </div>
+  </div>
+
+  <!-- צד ימין -->
+  <div class="image-section"></div>
+
+</body>
+</html>
